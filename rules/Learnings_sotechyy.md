@@ -4,6 +4,23 @@ Rule: every Sunday the weekly review adds a new "Week" entry at the top and rewr
 
 Score = (likes + 3 x comments + 3 x saves + 4 x shares) per 1,000 views. Weeks are Mon-Sun: Week 0 = 18-29 Nov, Week 1 = 30 Nov-6 Dec, Week 2 = 7-13 Dec, Week 3 = 14-20 Dec.
 
+## Week 3 (14-20 Dec) vs Week 2 (7-13 Dec): reviewed 22 Dec 02:15 MYT (Buffer MCP, coordinator)
+| | Week 2 | Week 3 |
+|---|---|---|
+| Posts sent | 33 | 25 |
+| Total views | 234.6K | 163.9K (-30%) |
+| Views per post | 7.1K | 6.6K (-7%) |
+| Reach | 123.5K | 79.5K (-36%) |
+| Likes / shares / saves | 267 / 584 / 67 | 101 / 108 / 33 |
+| Follows (Buffer per-post) | 3 | 0 |
+- Most of the drop is fewer posts (25 vs 33), not weaker posts. W2 shares include the odd 504 on the shagun post.
+- Top W3: gold necklace bill Rs 1,16,903 (20 Dec, 22.9K, 11 saves), mausi "bank" voice-call scam (13.8K), papa ITR before 31 Dec (10.9K), same salary two friends SIP (10.8K), PF passbook (9.1K), papa job loss emergency fund (8.6K).
+- Bottom W3: the "Rs X:" trend hooks about shows/films/news: show prize money 3.5K, first salary Rs 35,000 3.4K, online love scam 3.4K, appraisal 2.6K, metro vs car 2.5K, mama video-call scam 2.4K, movie ticket 4.5K.
+- KEEP: mummy/papa/family money admin (gold bill, nominee, ITR, emergency fund, insurance claim), scams told as a family member's story.
+- STOP/CUT: trend posts where the trend is the hook and the money point is weak; they average about 3K vs 9K+ for family stories.
+- TEST: trend posts that start from a family money problem and only mention the trend inside.
+- 21 Dec posts still immature; SBI fuel card fee 2.2K and bank cyber attack 0.8K at under 15h.
+
 ## Week 2 FINAL + Week 3 early read: reviewed 16 Dec 03:50 MYT (Buffer MCP)
 
 ### Week 2 (7-13 Dec) final, all 48h+
@@ -122,3 +139,7 @@ Score = (likes + 3 x comments + 3 x saves + 4 x shares) per 1,000 views. Weeks a
 
 ## Design rule (Rajani, 19 Dec): black-bold + Rajni's face
 - At least 2 posts a day in the black-bold style of the top posts (black bg, yellow + white text) with Rajni's photo big and clear. Photo either melts softly into black (no hard cut-out edge) or keeps its own background with black gradients top and bottom. Details in Daily_Post_Mix_Rule.md.
+
+## Rule (Rajani, 23 Dec): no big page name on slides, no #sotechyy, Hindi slide text. Details in Daily_Post_Mix_Rule.md.
+
+- 24 Dec (her rule): slides to Buffer always via GitHub repo + raw links (one approval), never per-slide uploads; if GitHub fails ask her to log in.
